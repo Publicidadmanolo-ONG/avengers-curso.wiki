@@ -1,5 +1,5 @@
 ## [Home](Home)
 
-## [About Page](About Page)
+## [About](About)
 
 ### [Contact](Contact)
